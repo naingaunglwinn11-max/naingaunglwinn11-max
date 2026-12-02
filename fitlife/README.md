@@ -1,5 +1,7 @@
 # FitLife Android Application
 
+[Standalone FitLife source repository](https://github.com/naingaunglwinn11-max/fitlife-android-portfolio) · includes Gradle configuration, tests, and the emulator screenshot.
+
 FitLife is a native Android fitness planner developed for the University of Sunderland Android Mobile Development module. It combines workout discovery, schedule planning and exercise checklists with on-device Room storage.
 
 ## Application structure
