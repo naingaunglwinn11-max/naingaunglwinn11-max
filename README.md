@@ -11,7 +11,7 @@ My academic projects span Python, Flask, Kotlin, Flutter, SQL, Power BI, machine
 - [Football Expected Goals Prediction](https://github.com/naingaunglwinn11-max/football-xg-portfolio) — reproducible Python modeling and an attributed 0.8504 ROC-AUC result.
 - [FitLife 2.0](https://github.com/naingaunglwinn11-max/fitlife-android-portfolio) — Native Android training app built with Kotlin, Jetpack Compose and Room. Explore the Samsung walkthrough, workout timing, account-scoped storage and engineering case study.
 - [Football Accessories Database](https://github.com/naingaunglwinn11-max/football-accessories-database) — Oracle object-relational modeling and MongoDB aggregation for a retail scenario.
-- [AWS E-commerce Cloud Infrastructure](https://github.com/naingaunglwinn11-max/aws-ecommerce-cloud-infrastructure) — archived lab case study on AWS networking, compute, load balancing, storage and monitoring.
+- [Myanmar E-Mart — AWS Cloud Infrastructure](https://github.com/naingaunglwinn11-max/aws-ecommerce-cloud-infrastructure) — archived lab case study on AWS networking, compute, load balancing, storage and monitoring.
 
 ## More projects
 
